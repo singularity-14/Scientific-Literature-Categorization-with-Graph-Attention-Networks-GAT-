@@ -1,0 +1,9 @@
+venv/
+temp/
+data/Cora
+model_weights/
+__pycache__/
+*.pth
+.dockerignore
+to_uninstall.txt
+logs.txt
